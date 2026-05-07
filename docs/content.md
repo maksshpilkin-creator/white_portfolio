@@ -33,7 +33,7 @@ Items marked [INFERRED] are reasonable completions where screenshot text was unr
 приводят клиентов
 вашему бизнесу
 ```
-("приводят клиентов" rendered in gold #C8A96E)
+("приводят клиентов" wrapped in `.accent` — color #1A1A1A, visually emphasized via underline / weight on light bg)
 
 **Subheadline:**
 Лендинги, сайты-визитки и автоматизация заявок для кафе, салонов и магазинов. Под ключ за 5–7 дней.

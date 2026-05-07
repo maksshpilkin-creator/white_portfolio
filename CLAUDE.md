@@ -48,10 +48,12 @@ Return complete [filename]. No partial output.
 **CTA:** https://t.me/devbymax | **Language:** Russian UI, English code
 **Stack:** HTML + CSS + Vanilla JS | **Deploy:** Netlify
 
-**Key design tokens:**
+**Key design tokens (white theme):**
 ```
---bg #0A0A0A | --surface #141414 | --accent #C8A96E
---text #F0F0F0 | --muted #888888 | --border rgba(255,255,255,0.08)
+--bg #F0F0EE | --surface #FFFFFF | --surface-2 #F7F7F5
+--accent #1A1A1A | --accent-hover #333333
+--text #1A1A1A | --muted #888888
+--border rgba(0,0,0,0.08) | --border-hover rgba(0,0,0,0.15)
 Headings: Syne 700 | Body: Inter 400-500
 ```
 

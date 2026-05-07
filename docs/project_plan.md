@@ -14,7 +14,7 @@
 
 **Definition of done:**
 - Google Fonts loaded: Syne (600,700), Inter (400,500)
-- All CSS vars defined: --bg, --surface, --accent, --text, --muted, --border
+- All CSS vars defined: --bg (#F0F0EE), --surface (#FFFFFF), --surface-2 (#F7F7F5), --accent (#1A1A1A), --accent-hover (#333333), --text (#1A1A1A), --muted (#888888), --border (rgba(0,0,0,0.08)), --border-hover (rgba(0,0,0,0.15))
 - OG meta tags: title, description, image placeholder, url
 - All 11 sections present as empty `<section id="...">` with correct IDs:
   header, hero, social-proof, problems, services, cases, process, pricing, faq, cta, footer
@@ -37,11 +37,11 @@
 - Nav links: Услуги | Цены | Проекты | Связь
 - Header CTA button: "Напишите в TG →" links to https://t.me/devbymax
 - Hero: 2-column grid, left = text, right = browser mockup
-- H1: "Делаю сайты, которые приводят клиентов вашему бизнесу" — "приводят клиентов" in #C8A96E
+- H1: "Делаю сайты, которые приводят клиентов вашему бизнесу" — "приводят клиентов" highlighted via .accent (color #1A1A1A, can use underline / weight emphasis on white bg)
 - Subheadline: "Лендинги, сайты-визитки и автоматизация заявок для кафе, салонов и магазинов. Под ключ за 5-7 дней."
 - Primary CTA: "Обсудить проект →" → https://t.me/devbymax
 - Secondary CTA: "Смотреть работы →" → #cases (anchor)
-- Browser mockup: CSS-only, dark window chrome, content area with gradient, floating badge "15 заявок за первый месяц 🔥"
+- Browser mockup: CSS-only, light window chrome (bg #F7F7F5), content area with subtle light gradient/grid, floating badge "15 заявок за первый месяц 🔥" (bg #FFFFFF, border 1px rgba(0,0,0,0.12))
 - Trust line below CTAs
 
 **Ref screenshot:** refs/9.png
@@ -66,7 +66,7 @@
   - 🔍 "Клиенты не находят вас" / "Ищут услуги в Google, но — они уходят к конкуренту, у которого есть сайт."
   - 💬 "Нет удобного способа связаться" / "Клиент хочет написать вам что-нибудь, но не знает как. Уходит к тому, у кого есть сайт."
   - 😰 "Страшно начать" / "Кажется, что делать сайт долго, дорого, и непонятно. Но это не так — я помогаю сделать это просто."
-- Resolution line: "Я решаю все три проблемы. Быстро, понятно и без головной боли." — centered, gold color
+- Resolution line: "Я решаю все три проблемы. Быстро, понятно и без головной боли." — centered, color #1A1A1A
 
 **Ref screenshot:** refs/10.png
 
@@ -88,8 +88,8 @@
   2. 📋 **Сайт-визитка** — "Быстрый сайт для представления вас или вашего бизнеса. Имя, контакты, услуги."
   3. ⚙️ **Сайт + автоматизация** — "Интеграция с Telegram, создание автоответов и воронки заявок."
   4. 🎯 **Квиз / опрос** — "Интерактивный опрос для сбора лидов. Отправка результатов в Telegram."
-- Each card has hover state: border brighten, translateY(-4px), gold glow
-- Emoji 40px, H3 Syne 600 20px, body Inter 400 15px #888888
+- Each card has hover state: border darken (rgba(0,0,0,0.15)), translateY(-4px), soft shadow `0 8px 24px rgba(0,0,0,0.06)`
+- Emoji 40px, H3 Syne 600 20px #1A1A1A, body Inter 400 15px #888888
 
 **Ref screenshot:** refs/8.png
 
@@ -116,15 +116,15 @@
   - Проблема block + Решение block
   - Metrics: 2 дней | 41 заявка | 12 клиентов
   - Testimonial: quote + "— Дмитрий, владелец Romma"
-- Metrics numbers: Syne 700 36px #C8A96E
-- Case card image area: CSS gradient dark placeholder (left column)
+- Metrics numbers: Syne 700 36px #1A1A1A
+- Case card image area: CSS gradient light placeholder (left column, bg `linear-gradient(135deg, #F7F7F5, #F0F0EE)`)
 
 **Ref screenshots:** refs/2.png, refs/3.png
 
 ---
 
 ## Phase 6 — Process
-**What to build:** 5-step zigzag timeline with numbered gold circles and day badges.
+**What to build:** 5-step zigzag timeline with numbered black circles and day badges.
 
 **Files changed:**
 - `index.html` — process markup
@@ -140,9 +140,9 @@
   3. **Разработка** — День 3–4 — "Верстаю сайт: HTML, CSS, анимации. Адаптив под все устройства. Вы видите прогресс."
   4. **Правки** — День 5 — "Вносим до 3 раундов правок. Всё по делу — без задержек."
   5. **Запуск** — День 6–7 — "Подключаю домен, настраиваю хостинг, проверяю форму и метрики. Сайт живёт."
-- Gold numbered circle: 40px, bg #C8A96E, color #0A0A0A, Syne 700
-- Day badge: pill, bg rgba(200,169,110,0.12), color #C8A96E
-- Vertical dashed line connecting steps: rgba(200,169,110,0.2)
+- Numbered circle: 40px, bg #1A1A1A, color #FFFFFF, Syne 700
+- Day badge: pill, bg #F0F0EE, border 1px rgba(0,0,0,0.12), color #1A1A1A
+- Vertical dashed line connecting steps: rgba(0,0,0,0.15)
 - Mobile: single column, left-aligned
 
 **Ref screenshots:** refs/5.png, refs/11.png
@@ -190,9 +190,9 @@
   - Button ghost: "Выбрать"
 
 - All "Выбрать" buttons → https://t.me/devbymax
-- "Популярный" badge: absolute positioned above middle card, pill, bg #C8A96E, color #0A0A0A
-- Middle card: border 1px rgba(200,169,110,0.4), slight scale(1.02)
-- Price: Syne 700 36px #C8A96E
+- "Популярный" badge: absolute positioned above middle card, pill, bg #1A1A1A, color #FFFFFF
+- Middle card: border 1px rgba(0,0,0,0.20), slight scale(1.02), box-shadow `0 8px 32px rgba(0,0,0,0.06)`
+- Price: Syne 700 36px #1A1A1A
 - Mobile: single column (Бизнес card first)
 
 **Ref screenshots:** refs/1.png, refs/4.png, refs/12.png
@@ -210,8 +210,8 @@
 **Definition of done:**
 - FAQ accordion (5–6 items), JS toggle, max-height animation 0.35s
 - Questions from docs/content.md FAQ section
-- Final CTA: radial glow bg, H2 56px centered, sub text, large Telegram button
-- Footer: logo + tagline left, nav links right, copyright bar below
+- Final CTA: subtle radial wash bg (rgba(0,0,0,0.04)), H2 56px centered #1A1A1A, sub text, large Telegram button (primary)
+- Footer: logo + tagline left, nav links right, copyright bar below (bg #F7F7F5, border-top 1px rgba(0,0,0,0.06))
 - All Telegram links point to https://t.me/devbymax
 
 **Ref screenshots:** none (derived from design system)
@@ -247,8 +247,8 @@
 - All grids collapse to single column at ≤768px
 - Hero: text full width, browser mockup below or hidden
 - H1: 40px on mobile
-- Hamburger menu: ☰ icon, full-screen overlay nav, close on link click
-- Sticky bottom CTA bar (mobile only): "Написать в Telegram →" button fixed bottom, bg #C8A96E, color #0A0A0A
+- Hamburger menu: ☰ icon, full-screen overlay nav (bg #FFFFFF), close on link click
+- Sticky bottom CTA bar (mobile only): "Написать в Telegram →" button fixed bottom, bg #1A1A1A, color #FFFFFF
 - No horizontal overflow at 375px
 - Touch targets ≥ 44px
 - Images lazy-loaded
